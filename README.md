@@ -20,7 +20,7 @@ accordingly: **Saturday is the highest-value day and must not be cut.**
 
 ## Decisions to lock before you start
 
-**Language: Python.** The firm's stack skews Java (Deephaven) and Python for tooling and
+**Language: Python.** The firm's stack skews Java and Python for tooling and
 pipelines, but nobody penalizes Python in a timed round and you will write roughly twice as
 fast. Say this out loud early:
 
